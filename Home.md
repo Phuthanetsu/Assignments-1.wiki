@@ -1,3 +1,8 @@
 Welcome to the Assignments-1 wiki!
-![installjenkins](C:\Users\HP\Documents\GitHub\Assignments-1\image_jenkins)
+
+1.ติดตั้ง Jenkins 
+
+![](https://github.com/Phuthanetsu/Assignments-1/blob/main/image_jenkins/installjenkins.PNG)
+
+
 
